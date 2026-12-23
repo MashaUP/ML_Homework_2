@@ -1,0 +1,7 @@
+tensorflow>=2.10
+h5py
+numpy
+pandas
+scikit-learn
+Pillow
+matplotlib
