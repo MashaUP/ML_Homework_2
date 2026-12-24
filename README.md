@@ -38,8 +38,8 @@ The [`data/spqr_dataset/`](data/spqr_dataset) folder holds 2,452 frames and thei
 ## Run it
 
 ```bash
-git clone https://github.com/MashaUP/ML_Homework_2.git     # about 200 MB to download
-cd ML_Homework_2
+git clone https://github.com/MashaUP/Soccer_Robot_Vision.git     # about 200 MB to download
+cd Soccer_Robot_Vision
 pip install -r requirements.txt
 
 python src/evaluate.py               # classifier: accuracy, recall, confusion matrix
